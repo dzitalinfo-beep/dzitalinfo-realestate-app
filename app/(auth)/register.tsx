@@ -12,7 +12,7 @@ export default function RegisterScreen() {
 
   return (
     <SafeAreaView style={styles.container}>
-      <Header title="User Registration" subtitle="Urban Estates Portal" />
+      <Header title="User Registration" subtitle="DzitalInfo Portal" />
       <ScrollView contentContainerStyle={styles.content}>
         <View style={styles.card}>
           <Text style={styles.heading}>Create Your Account</Text>

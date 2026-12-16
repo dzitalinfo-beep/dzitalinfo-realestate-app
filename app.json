@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "dzitalinfo-realestate-app",
+    "name": "DzitalInfo Real Estate",
     "slug": "dzitalinfo-realestate-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -27,6 +27,6 @@
       "expo-asset",
       "expo-font"
     ],
-    "scheme": "urbanestates"
+    "scheme": "dzitalinfo"
   }
 }
